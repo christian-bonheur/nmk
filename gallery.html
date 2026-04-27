@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Puppy Gallery</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      padding: 20px;
+      text-align: center;
+    }
+
+    h1 {
+      margin-bottom: 30px;
+    }
+
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      width: 220px;
+      border-radius: 10px;
+      box-shadow: 0 0 8px rgba(0,0,0,0.2);
+      overflow: hidden;
+      padding-bottom: 15px;
+    }
+
+    .card img {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+    }
+
+    .card h3 {
+      margin: 10px 0 5px;
+    }
+
+    .card p {
+      margin: 5px 10px;
+      font-size: 14px;
+    }
+
+    .price {
+      font-weight: bold;
+      color: green;
+    }
+
+    .adopt-btn {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 20px;
+      background-color: #ff9800;
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+      font-size: 14px;
+      transition: 0.3s;
+    }
+
+    /* Hover effect */
+    .adopt-btn:hover {
+      background-color: green;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Puppy Gallery</h1>
+
+  <div class="gallery">
+
+    <div class="card">
+      <img src="https://placedog.net/400/300?id=1" alt="Buddy">
+      <h3>Buddy</h3>
+      <p><strong>Habit:</strong> Loves playing with balls</p>
+      <p class="price">Price: $200</p>
+      <a href="login.html" class="adopt-btn">Adopt Me</a>
+    </div>
+
+    <div class="card">
+      <img src="https://placedog.net/400/300?id=2" alt="Max">
+      <h3>Max</h3>
+      <p><strong>Habit:</strong> Enjoys running in the park</p>
+      <p class="price">Price: $250</p>
+      <a href="login.html" class="adopt-btn">Adopt Me</a>
+    </div>
+
+    <div class="card">
+      <img src="https://placedog.net/400/300?id=3" alt="Bella">
+      <h3>Bella</h3>
+      <p><strong>Habit:</strong> Sleeps on soft pillows</p>
+      <p class="price">Price: $300</p>
+      <a href="login.html" class="adopt-btn">Adopt Me</a>
+    </div>
+
+    <div class="card">
+      <img src="https://placedog.net/400/300?id=4" alt="Rocky">
+      <h3>Rocky</h3>
+      <p><strong>Habit:</strong> Likes barking at strangers</p>
+      <p class="price">Price: $280</p>
+      <a href="login.html" class="adopt-btn">Adopt Me</a>
+    </div>
+
+    <div class="card">
+      <img src="https://placedog.net/400/300?id=5" alt="Lucy">
+      <h3>Lucy</h3>
+      <p><strong>Habit:</strong> Loves eating treats</p>
+      <p class="price">Price: $230</p>
+      <a href="login.html" class="adopt-btn">Adopt Me</a>
+    </div>
+
+  </div>
+
+</body>
+</html>
